@@ -4,15 +4,15 @@ export const SITE = {
   tagline: 'LEARN. PRACTICE. GROW. GET PLACED.',
   slogan: 'Skills Today, A Brighter Tomorrow.',
   // Canonical production domain (no trailing slash). Used for canonical/OG URLs and sitemap.xml.
-  url: 'https://techzenza.in',
+  url: 'https://www.techzenza.in',
   // Sitemap <lastmod> (YYYY-MM-DD). Update only when the page content actually changes.
-  lastModified: '2026-10-23',
+  lastModified: '2026-12-04',
   phone: '+918220476984',
   phoneDisplay: '+91 82204 76984',
   email: 'techzenza@gmail.com',
   address: '21, Jawaharlal Nehru Salai, Ambal Nagar, Ekkatuthangal, Chennai, Tamil Nadu – 600 032',
   shortAddress: 'Ekkatuthangal, Chennai – 600 032',
-  websites: ['https://www.techzenza.com', 'https://techzenza.in'],
+  websites: ['https://www.techzenza.in'],
   enquiryForm:
     'https://docs.google.com/forms/d/e/1FAIpQLSf-HglE-qvD_8o1LQgaMsPsKxOp6GhBjMZTbBRsyuocd3dEIA/viewform?usp=publish-editor',
   whatsapp:

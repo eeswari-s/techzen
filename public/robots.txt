@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://techzenza.in/sitemap.xml
+Sitemap: https://www.techzenza.in/sitemap.xml

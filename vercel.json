@@ -1,0 +1,16 @@
+{
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "techzenza.com" }],
+      "destination": "https://www.techzenza.in/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "www.techzenza.com" }],
+      "destination": "https://www.techzenza.in/:path*",
+      "permanent": true
+    }
+  ]
+}
