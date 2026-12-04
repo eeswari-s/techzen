@@ -36,7 +36,8 @@ export default function Footer() {
           </motion.a>
           <p className="mt-4 font-bold text-gold">{SITE.slogan}</p>
           <p className="mt-3 max-w-xs text-sm leading-relaxed">
-            Industry-oriented IT training, practical learning and career guidance in Chennai.
+            Supporting students and working professionals in Chennai — live classes, mentors, and placement support
+            until the offer letter.
           </p>
           <SocialIcons withWhatsApp className="mt-6" size="h-11 w-11" />
         </div>

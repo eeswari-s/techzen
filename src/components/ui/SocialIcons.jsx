@@ -1,10 +1,11 @@
-import { FaLinkedinIn, FaInstagram, FaWhatsapp } from 'react-icons/fa';
+import { FaLinkedinIn, FaInstagram, FaFacebookF, FaWhatsapp } from 'react-icons/fa';
 import { SITE } from '../../data/site';
 
 export default function SocialIcons({ className = '', size = 'h-10 w-10', withWhatsApp = false }) {
   const items = [
     { href: SITE.social.linkedin, label: 'TECHZENZA on LinkedIn', Icon: FaLinkedinIn },
     { href: SITE.social.instagram, label: 'TECHZENZA on Instagram', Icon: FaInstagram },
+    { href: SITE.social.facebook, label: 'TECHZENZA on Facebook', Icon: FaFacebookF },
   ];
   if (withWhatsApp) items.push({ href: SITE.whatsapp, label: 'Chat with TECHZENZA on WhatsApp', Icon: FaWhatsapp });
 

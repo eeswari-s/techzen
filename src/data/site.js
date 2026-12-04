@@ -20,6 +20,7 @@ export const SITE = {
   social: {
     linkedin: 'https://www.linkedin.com/company/techzenza/',
     instagram: 'https://www.instagram.com/techzenza?cplk=MWRjNGpzaDJlM3AzbQ==',
+    facebook: 'https://www.facebook.com/techzenzatechnology',
   },
   // Google Maps embed (Share → Embed a map → copy only the src="…" URL)
   mapEmbed:

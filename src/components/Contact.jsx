@@ -1,5 +1,5 @@
 import { FiGlobe, FiMail, FiMapPin, FiPhone } from 'react-icons/fi';
-import { FaInstagram, FaLinkedinIn, FaWhatsapp } from 'react-icons/fa';
+import { FaFacebookF, FaInstagram, FaLinkedinIn, FaWhatsapp } from 'react-icons/fa';
 import { SITE } from '../data/site';
 import SectionHeading from './ui/SectionHeading';
 import Reveal, { Stagger, StaggerItem } from './ui/Reveal';
@@ -90,6 +90,14 @@ export default function Contact() {
                   className="btn flex-1 border border-line bg-white text-navy-text hover:border-[#C13584] hover:text-[#C13584] focus-visible:ring-offset-white"
                 >
                   <FaInstagram className="h-4 w-4" aria-hidden="true" /> Instagram
+                </a>
+                <a
+                  href={SITE.social.facebook}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn flex-1 border border-line bg-white text-navy-text hover:border-[#1877F2] hover:text-[#1877F2] focus-visible:ring-offset-white"
+                >
+                  <FaFacebookF className="h-4 w-4" aria-hidden="true" /> Facebook
                 </a>
               </div>
             </Reveal>
